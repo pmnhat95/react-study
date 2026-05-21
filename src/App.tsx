@@ -7,6 +7,7 @@ import HomePage from './pages/HomePage';
 import NoteDetailPage from './pages/NoteDetailPage';
 import AddNotePage from './pages/AddNotePage';
 import EditNotePage from './pages/EditNotePage';
+import ContactPage from './pages/ContactPage';
 import AppLayout from './layout/AppLayout';
 import { ThemeProvider } from './context/ThemeContext';
 
@@ -30,6 +31,7 @@ function App() {
               <Route path="add" element={<AddNotePage />} />
               <Route path="note/:id" element={<NoteDetailPage />} />
               <Route path="note/edit/:id" element={<EditNotePage />} />
+              <Route path="contact" element={<ContactPage />} />
             </Route>
           ) : (
             <Route path="/app/*" element={<Navigate to="/login" replace />} />

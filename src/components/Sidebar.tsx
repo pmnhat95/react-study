@@ -27,6 +27,12 @@ export default function Sidebar() {
       })}>
         ➕ Thêm ghi chú
       </NavLink>
+      <NavLink to="/app/contact" end style={({ isActive }) => ({
+        ...linkStyle,
+        ...(isActive ? activeStyle : {})
+      })}>
+        📬 Liên hệ
+      </NavLink>
     </nav>
   );
 }
